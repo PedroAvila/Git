@@ -1,0 +1,85 @@
+git init => Crear el repositorio local
+git add index.html => Poner en el escenario
+git commit => Crea un historial
+git status =>  Nos dice que es lo que se modifico, que esta en el state
+
+git add "*.txt" => Agrega todos los txt del TODO el proyecto
+git add *.txt => Agrega todos los txt en el directorio actual
+git add --all => Agrega todos los archivos
+git add <lista de archivos> => Agrega los archivos que listemos
+git add pdfs/*.pdf => Agrega todos los PDFs dentro de la carpeta PDFs
+git add pdfs/ => Agrega todos los archivos dentro de la carpeta PDFs
+git checkout da1b631 
+git checkout -- . => Para revertir cambios
+git commit -am "Mensaje" => sirve para guardar rápido y hacer commit
+
+//*************** Rama por usuario(Feature branch) ***************//
+git fetch
+git branch -a
+git checkout rama-capitan
+*************************
+git checkout master
+git merge rama-capitan
+git push
+************************
+git push origin rama-silver
+
+//***************** Subir archivos a un nuevo repositorio en GitHub *************//
+git init => Dentro de la carpeta
+git add . => Agregar todo
+git commit -m "Mensaje"
+git remote add origin url donde esta el repositorio en GitHub
+git push -u origin master
+
+git checkout -b rama-villanos => Crear una nueva rama para modificaciones
+git push origin rama-villanos => Subir a GitHub pero a una rama
+********* RAMAS **********
+git checkout -b => Crear una nueva rama
+git checkout master => Estar en la rama master
+git branch -D rama-villanos => Borrado
+git branch -v => Para ver todas las ramas
+git branch rama-name => Crea un a nueva rama
+git branch => Para ver las ramas
+git checkout rama-villanos => Cambiar de ramas
+git diff rama-villanos master => Comparar ramas
+git merge rama-villanos => Fusionar en master, para esto se debe estar en master
+**********************************
+git pull => para obtener todos los cambios
+git branch -a => Para ver todas las ramas
+git commit -am "Mensaje" agrega y hace commit en un solo paso
+git push origin rama-misiones "Subiendo los cambios a esa rama"
+git push origin :rama-misiones => Para borrarlo remotamente
+git remote prune origin => Cuando ya se borro desde GitHub
+git tag -a v1-0-0 -m "Versión 1 - Lista para producción" => Creando tag
+git push --tags
+git stash => Guardar los cambios en un determinado lugar.
+git stash list => Ver los trabajos en progreso.
+git stash pop => Recuperar lo que esta en el stash
+git rebase master => Hacer varios commit
+Cambiar a rama master
+git chekout master
+git merge rama-misiones-completadas
+git rebase -i HEAD~4 => Rebase interactivo.
+git checkout -- misiones.md => Es para no modificar este archivo
+git reset HEAD^ => Revertir cambios sin destruirlos
+git rebase --continue => Cuando se termina de separar dos commit
+
+Para descargar el proyecto creado: git clone URL 
+Para agregar cambios localmente: git add . 
+Para agrupar cambios con un mensaje: git commit -m "Texto" 
+Para mandarlo al repo remoto: git push 
+Para descargar cambios de otros, primero guardar los tuyos con git stash -u 
+Para descargar los cambios: git pull 
+Para combinar los cambios con los tuyos git stash pop 
+Otros comandos utiles git status, git log
+
+
+
+
+ 
+
+ 
+ 
+ 
+
+
